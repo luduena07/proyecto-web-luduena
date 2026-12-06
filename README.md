@@ -14,5 +14,13 @@ Este proyecto consiste en una página web básica creada únicamente con HTML pa
 
 ## Instalación y uso
 1. Clona el repositorio en tu ordenador:
-   ```bash
-   git clone https://github.com/luduena07/proyecto-web-luduena.git
+
+~~~bash
+git clone https://github.com/luduena07/proyecto-web-luduena.git
+~~~
+
+2. Abre la carpeta del proyecto y haz doble clic sobre el archivo `index.html` para abrirlo en cualquier navegador web.
+
+## Mejoras implementadas
+- **Menú de navegación (`feature/menu`):** barra de navegación superior con enlaces internos hacia `#inicio` y `#contacto`.
+- **Formulario de contacto (`feature/contacto`):** formulario básico en HTML con campos de nombre, correo electrónico y mensaje.

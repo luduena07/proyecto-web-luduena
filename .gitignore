@@ -1,0 +1,7 @@
+# Carpeta de configuración de Visual Studio Code
+.vscode/
+
+# Archivos de registro y temporales del sistema
+*.log
+.DS_Store
+Thumbs.db
